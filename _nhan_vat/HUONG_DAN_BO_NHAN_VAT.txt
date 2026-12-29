@@ -1,0 +1,7 @@
+BỘ NHÂN VẬT ĐƠN GIẢN HÓA – MẬT MÃ KHOA HỌC (vẽ lại từ hai ảnh chuẩn, dùng cho mọi tập)
+Mỗi nhân vật một thư mục <ten>_don_gian/:
+- day_du.png: nhân vật ghép hoàn chỉnh.
+- lop/: các lớp tách rời (đầu, thân, tay trên/dưới/bàn tay, chân trên/dưới, mắt, miệng, lông mày). Số thứ tự = thứ tự chồng từ dưới lên.
+- mieng/: khép, hé, to, tròn, cười, mếu, nghiến răng.
+- mat/: mở, lim dim, nhắm, liếc, trợn, cười, nheo.
+Mọi ảnh PNG nền trong suốt, cùng khổ 1200x1500, đặt chồng trùng góc là khớp vị trí.
